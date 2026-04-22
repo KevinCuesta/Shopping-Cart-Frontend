@@ -12,3 +12,4 @@ export const api = axios.create({
 export const fetchProducts = () => api.get('/products');
 export const fetchCategories = () => api.get('/categories');
 export const checkout = (items, userId) => api.post('/checkout', { items, userId });
+export const fetchHealth = () => api.get('/health');

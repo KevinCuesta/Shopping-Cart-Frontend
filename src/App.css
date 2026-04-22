@@ -75,6 +75,71 @@
   height: fit-content;
 }
 
+.confirmation-panel {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(31, 77, 69, 0.15);
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.confirmation-panel h2 {
+  margin-top: 0;
+  color: #1f4d45;
+}
+
+.stock-warning {
+  background: #fff4e6;
+  border: 1px solid #ffcc80;
+  color: #663c00;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 14px rgba(255, 181, 57, 0.15);
+}
+
+.stock-warning p {
+  margin: 0.5rem 0 0;
+  line-height: 1.4;
+}
+
+.close-warning {
+  background: #ffb74d;
+  border: none;
+  border-radius: 0.5rem;
+  color: #4e2a04;
+  cursor: pointer;
+  margin-top: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+
+.close-warning:hover {
+  background: #ffa726;
+}
+
+.order-summary-card {
+  background: #f7fffb;
+  border: 1px solid #d7f0e2;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.continue-btn {
+  background-color: #1a5b4f;
+  color: white;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1.3rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background-color: #155043;
+}
+
 @media (max-width: 1024px) {
   .main-content {
     grid-template-columns: 1fr;
