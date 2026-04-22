@@ -13,8 +13,8 @@ function ShoppingCart({ items, onRemove, onUpdateQuantity, onCheckout, isLoading
 
       {items.length === 0 ? (
         <div className="empty-cart">
-          <p>Your cart is empty</p>
-          <p className="empty-msg">Add items to get started!</p>
+          <p>Tu carrito está vacío</p>
+          <p className="empty-msg">Agrega productos para comenzar</p>
         </div>
       ) : (
         <>
@@ -23,7 +23,7 @@ function ShoppingCart({ items, onRemove, onUpdateQuantity, onCheckout, isLoading
               <div key={item.productId} className="cart-item">
                 <div className="item-info">
                   <h4>{item.name}</h4>
-                  <p className="item-price">${parseFloat(item.price).toFixed(2)} each</p>
+                  <p className="item-price">${parseFloat(item.price).toFixed(2)} cada uno</p>
                 </div>
                 <div className="item-quantity">
                   <button onClick={() => onUpdateQuantity(item.productId, item.quantity - 1)}>
@@ -59,7 +59,7 @@ function ShoppingCart({ items, onRemove, onUpdateQuantity, onCheckout, isLoading
               <span>${total.toFixed(2)}</span>
             </div>
             <div className="summary-row">
-              <span>Tax (estimated):</span>
+              <span>Impuestos (estimado):</span>
               <span>${(total * 0.1).toFixed(2)}</span>
             </div>
             <div className="summary-row total">
@@ -73,7 +73,7 @@ function ShoppingCart({ items, onRemove, onUpdateQuantity, onCheckout, isLoading
             onClick={onCheckout}
             disabled={isLoading}
           >
-            {isLoading ? 'Processing...' : 'Checkout & Save Order'}
+            {isLoading ? 'Procesando...' : 'Pagar y guardar orden'}
           </button>
         </>
       )}

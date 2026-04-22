@@ -5,7 +5,7 @@ function ProductList({ products, onAddToCart }) {
   return (
     <div className="product-list">
       {products.length === 0 ? (
-        <p className="no-products">No products available</p>
+        <p className="no-products">No hay productos disponibles</p>
       ) : (
         products.map(product => (
           <div key={product.id} className="product-card">
@@ -32,7 +32,7 @@ function ProductList({ products, onAddToCart }) {
                 onClick={() => onAddToCart(product)}
                 disabled={product.stock === 0}
               >
-                Add to Cart
+                Añadir al carrito
               </button>
             </div>
           </div>
